@@ -1,5 +1,3 @@
-# Lesson PLan
-
 **BEFORE START: Test that students can run this command: `npm install -g @angular/cli`. If they can't, then use personal PCs or focus on HTML/CSS for the day.**
 
 The day can be split into 2 sessions: morning and afternoon. Below are lesson plans for a normal day and an alternative day.
