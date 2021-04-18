@@ -1,64 +1,81 @@
-# Lesson PLan
+## Angular Day: Intro to Angular CLI
+>Time: ~60 minutes
 
-**BEFORE START: Test that students can run this command: `npm install -g @angular/cli`. If they can't, then use personal PCs or focus on HTML/CSS for the day.**
+The day starts with an intro and live demo. The demo turns into a code along to build Team Dipper app together.
 
-The day can be split into 2 sessions: morning and afternoon. Below are lesson plans for a normal day and an alternative day.
+Post image of "It works/doesn't work ...why" in slack to kick off the theme of the day.
 
-## HTML and CSS Day
+**Objectives:**
+- Angular CLI: `ng new app` 
+- Angular CLI: About `package.json` scripts
+- Angular: app structure, file types (spec, html, ts) and naming
+- Style: CSS (basics, grid, flex), HTML (structure, layouts)
 
-The focus is exclusively on HTML/CSS challenges without Angular. 
+### Part 1: Creat a new app (I Do)
+>Time: ~5 minutes
 
-Brief lecture of HTML and CSS. Topics:
+This is the time to walk-thru the basic CLI commands for:
+- creating an app
+- running the app 
+- running the tests
 
-* Block vs Inline Elements
-* CSS Selectors and the Box Model
-* Positioning
+Create a demo throw-away app as the Team Dipper exercise is We Do.
 
-**Tips**
-- Always start with your HTML. Define the layout.
-- Add CSS once you have a good foundation of HTML to work with.
-- Simple == better
-- Remember: a lot of what we do on the web is create illusions. Don't aim for literal things. Aim for "this does the trick".
+### Part 2: File structure
+>Time: ~5 minutes
 
-### Browser Tools (We Do)
+Talk about the files generated for a new app. Explain:
+- component file
+- spec file
+- HTML and CSS
 
-The goal is to familiarize them with how to develop and debug with browser tools. Features to cover:
+Then move on.
 
-- Inspector panel
-- Console
-- Elements and CSS editor
+### Part 3: Components and Templates
+>Time: ~10-20 minutes
 
-###  You Do
+- Component decorator and its options
+- How its displayed: index.html, partials with app.component.html
+- Displaying data
+- Testing the component
 
-Learners will use the following resources (published in Learn) to complete the exercises:
+Then move on.
 
-* [MDN Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference)
-* [CSS Tricks](https://css-tricks.com/guides/)
+### Part 4: Tests
+>Time: ~10 minutes
 
-**1: Fix the Pet Love page (positioning)**
+Have them run the tests. One should fail and they're going to fix it. First, explain:
 
-This provides some introduction to structuring the HTML on a page. Focus on:
-- Positioning and alignment
-- Smart use of semantic HTML
+- Test setup with test bed
+- Component vs fixture
+- Assertions and matchers
+- [Test API Docs](https://angular.io/guide/testing)
 
-**2: Create a grid of shapes (html/css)**
-Resource: https://css-tricks.com/the-shapes-of-css/
+### Build Team Dipper (We Do)
+> Time: ~20 minutes
 
-Before diving into CSS, they should do these warm-ups:
-- [Flexbox Froggy](https://flexboxfroggy.com/)
-- [CSS Diner](https://flukeout.github.io/)
+> NOTE FOR REMOTE COURSES: The app is trivial enough that we don't want to spend an hour on this, so keep this section as short as possible or break them into teams for 30 minutes to complete it on their own before rejoining main room.
 
-The grid of shapes must include both hollow, filled, and combined versions. It must also have hover effects (student choice) for each shape. All primary geometric shapes from triangles to hexagon are required in addition to:
-- trapezoid
-- diamond
-- parallelogram
-- 6-point star
-- semicircle
+Team Dipper is a web design firm that creates graphics for websites using only HTML/CSS! They need to update their homepage with some examples of the work that they do.Your task is to help them in this endeavor!
 
-**3: Animated Diamond (Stretch Goal)**
-Create a grid of 16 tiles that contains a diamond drawn across at least 9 boxes. The diamond must have a border and a gradient fill. Hovering over the grid should animate the whole diamond to rotate clockwise.
+Instructor will build the same app alongside the students. Create the Team Dipper app as a class. Activity prompts:
 
-Any boxes that don't contain a part of the diamond should have a glowing 5 point start within it.
+1. Change the component selector
+2. Change the title property on the component
+3. Change some html and css
+
+Now it's time they finish on their own. Pair up!
+
+## Normal Afternoon: Team Dipper (You Do)
+
+Learners will continue to build the Team Dipper app. However, the goals will shift to focus on HTML/CSS. 
+
+**Objectives**:
+
+- Complete CSS Diner and Flexbox Froggy
+- Add the Ursa Major constellation to the landing page using HTML/CSS
+- Ursa should adapt to fit screen size and scale proportionally
+- Add any of the CSS challenges below!
 
 ## Extra Challenges
 
